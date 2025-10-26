@@ -1,0 +1,6 @@
+
+@page "/estudiantes"
+<EditForm Model="@estudiante" OnValidSubmit="Guardar">
+  <InputText @bind-Value="estudiante.Carne" pattern="^E[0-9]{3}$" required />
+  <!-- Otros campos -->
+</EditForm>
